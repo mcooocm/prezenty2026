@@ -96,16 +96,16 @@ window.GIFT_CONFIG = {
     ela: {
       id: "ela",
       eventId: "rusalka",
-      name: "Ela",
-      vocative: "Elu",
-      cardName: "Ela",
+      name: "Ella",
+      vocative: "Ellu",
+      cardName: "Ella",
       photo: "../assets/photos/ela.png",
       avatarColor: ["#52B788", "#FFD166"],
-      greeting: "Wesołych Świąt, Elu! 🎄",
+      greeting: "Wesołych Świąt, Ellu! 🎄",
       envelopeLine: "Mamy świąteczną niespodziankę — szykuje się coś pysznego w weekend 2–4 kwietnia…",
       personalNote: "Bo najlepsze przygody (i najlepsze kolacje!) to te przeżywane z przyjaciółką!",
       badge: "Mistrzyni Klimatu 🥂",
-      funFact: "Specjalistka od wyśmienitego towarzystwa i idealnego toastu. Bez Ciebie ta kuchnia nie ma pełnego smaku!",
+      funFact: "Dyrektor Regionalna z Polisą na Smak. Świetnie gotujesz, a groszek z puszki otwierasz tylko na specjalne okazje!",
       cardTeaser: "Wesołych Świąt! Wpisz w kalendarz weekend 2–4 kwietnia, zeskanuj kod i sprawdź, co się szykuje!"
     },
 
