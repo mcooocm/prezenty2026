@@ -1,0 +1,45 @@
+/* ==========================================================================
+   THEME: BROWAR UKIEL (Kraftowy, bursztynowo-chmielowy funky vibe)
+   ========================================================================== */
+
+:root {
+  --bg-base: #121113;
+  --text-light: #fffbeb;
+  --accent-primary: #f59e0b;
+  --accent-secondary: #84cc16;
+  --scratch-under-bg: #fdf6e9;
+  --scratch-under-ink: #1c1917;
+  --ticket-bg: linear-gradient(155deg, #24170c 0%, #111c16 100%);
+  --ticket-ink: #fffbeb;
+}
+
+.scene-1 {
+  background:
+    radial-gradient(circle at 80% 14%, rgba(180, 83, 9, 0.62) 0%, transparent 50%),
+    radial-gradient(circle at 18% 82%, rgba(20, 83, 45, 0.75) 0%, transparent 55%),
+    linear-gradient(175deg, #1b120c 0%, #0d1f15 100%);
+}
+
+.scene-2 {
+  background: linear-gradient(170deg, #fef3c7 0%, #fde68a 100%);
+  color: #1c1917;
+}
+
+.scene-2 .kicker {
+  color: #b45309;
+}
+
+.scene-3 {
+  background: linear-gradient(165deg, #14281d 0%, #0d1812 100%);
+  color: #fffbeb;
+}
+
+.scene-4 {
+  background: linear-gradient(165deg, #2d180a 0%, #160c06 100%);
+  color: #fffbeb;
+}
+
+.scene-5 {
+  background: radial-gradient(circle at 20% 20%, #2f1f0c 0%, #0e0d0f 70%);
+  color: #fffbeb;
+}

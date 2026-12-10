@@ -1,0 +1,45 @@
+/* ==========================================================================
+   THEME: RESTAURACJA RUSAŁKA (Kulinarno-botaniczny, ciepły funky vibe)
+   ========================================================================== */
+
+:root {
+  --bg-base: #1f1318;
+  --text-light: #fff9f2;
+  --accent-primary: #ffb703;
+  --accent-secondary: #e76f51;
+  --scratch-under-bg: #fff8ee;
+  --scratch-under-ink: #2b1810;
+  --ticket-bg: linear-gradient(155deg, #2b141d 0%, #1b3a2d 100%);
+  --ticket-ink: #fff9f2;
+}
+
+.scene-1 {
+  background:
+    radial-gradient(circle at 20% 12%, rgba(168, 36, 52, 0.72) 0%, transparent 52%),
+    radial-gradient(circle at 82% 85%, rgba(22, 82, 56, 0.72) 0%, transparent 54%),
+    linear-gradient(175deg, #280f18 0%, #14221a 100%);
+}
+
+.scene-2 {
+  background: linear-gradient(170deg, #fff3e2 0%, #fde2c8 100%);
+  color: #2b1810;
+}
+
+.scene-2 .kicker {
+  color: #9b2226;
+}
+
+.scene-3 {
+  background: linear-gradient(165deg, #1b4332 0%, #122b21 100%);
+  color: #fff9f2;
+}
+
+.scene-4 {
+  background: linear-gradient(165deg, #9b2226 0%, #5c1419 100%);
+  color: #fff9f2;
+}
+
+.scene-5 {
+  background: radial-gradient(circle at 80% 20%, #3a1c29 0%, #141d17 70%);
+  color: #fff9f2;
+}
