@@ -672,12 +672,23 @@
     `;
 
     const img = wrap.querySelector("img");
+    const basePhoto = member.photo.replace(/\.(jpg|jpeg|png|webp)$/i, "");
+    const photoCandidates = Array.from(
+      new Set([member.photo, `${basePhoto}.png`, `${basePhoto}.jpg`, `${basePhoto}.jpeg`, `${basePhoto}.webp`])
+    );
+    let candidateIdx = 0;
+
     img.addEventListener("error", () => {
-      img.remove();
-      const fb = document.createElement("div");
-      fb.className = "crew-avatar-fallback";
-      fb.innerHTML = `${initials}<span>${member.name}</span>`;
-      wrap.querySelector(".crew-photo-box").appendChild(fb);
+      candidateIdx++;
+      if (candidateIdx < photoCandidates.length) {
+        img.src = photoCandidates[candidateIdx];
+      } else {
+        img.remove();
+        const fb = document.createElement("div");
+        fb.className = "crew-avatar-fallback";
+        fb.innerHTML = `${initials}<span>${member.name}</span>`;
+        wrap.querySelector(".crew-photo-box").appendChild(fb);
+      }
     });
 
     wrap.addEventListener("click", () => {
