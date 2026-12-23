@@ -2,9 +2,8 @@
  * ⭐ GŁÓWNY PLIK KONFIGURACYJNY PREZENTÓW
  *
  * Tutaj w jednym miejscu zmienisz:
- * - imię Dobka (szukaj: id: "dobek")
  * - opisy, dedykacje i żarty dla każdej osoby
- * - ścieżki do zdjęć (domyślnie: ../assets/photos/<id>.jpg)
+ * - ścieżki do zdjęć (domyślnie: ../assets/photos/<id>.png)
  * - szczegóły wydarzeń i daty
  */
 
@@ -140,22 +139,6 @@ window.GIFT_CONFIG = {
       funFact: "Bez problemu odróżni IPA od APA po samym zapachu korka. Niezbędny filar ekipy!",
       cardTeaser: "Wesołych Świąt! Zablokuj 2–4 kwietnia, zeskanuj kod i sprawdź prezent dla ekipy!"
     },
-    dobek: {
-      id: "dobek",
-      eventId: "ukiel",
-      // 👇 TU ZMIEŃ IMIĘ DOBKA, GDY JUŻ JE WPISZESZ:
-      name: "Dobek",
-      vocative: "Dobku",
-      cardName: "Dobek",
-      photo: "../assets/photos/dobek.png",
-      avatarColor: ["#38BDF8", "#2563EB"],
-      greeting: "Wesołych Świąt, Dobek! 🎄",
-      envelopeLine: "Pod choinką czeka tajne zaproszenie na wspólną atrakcję w weekend 2–4 kwietnia…",
-      personalNote: "Szykuj się na świetne zwiedzanie, degustację i dobry czas z chłopakami!",
-      badge: "Dusza Towarzystwa 🔥",
-      funFact: "Gwarancja dobrego żartu w każdej minucie. Gdy wchodzi do taproomu, atmosfera od razu rośnie!",
-      cardTeaser: "Wesołych Świąt! W weekend 2–4 kwietnia czeka na Was atrakcja. Zeskanuj kod i odkryj jaka!"
-    },
     maks: {
       id: "maks",
       eventId: "ukiel",
@@ -170,21 +153,6 @@ window.GIFT_CONFIG = {
       badge: "Ekspert Degustacji 🍻",
       funFact: "Zawsze gotowy sprawdzić „jeszcze tylko ten jeden kran na próbę”. Energia ekipy na 110%!",
       cardTeaser: "Wesołych Świąt! 2–4 kwietnia — żadnych innych planów! Zeskanuj kod i zobacz prezent."
-    },
-    bogus: {
-      id: "bogus",
-      eventId: "ukiel",
-      name: "Boguś",
-      vocative: "Bogusiu",
-      cardName: "Boguś",
-      photo: "../assets/photos/bogus.png",
-      avatarColor: ["#A855F7", "#F59E0B"],
-      greeting: "Wesołych Świąt, Bogusiu! 🎄",
-      envelopeLine: "Pod choinką czeka zaproszenie na świetną atrakcję z ekipą w weekend 2–4 kwietnia…",
-      personalNote: "Dołączasz do najlepszego składu! Czas na dobre historie, zwiedzanie i rzemieślnicze piwo prosto z kranu!",
-      badge: "Mistrz Toastów 🥂",
-      funFact: "Bez niego ekipa nie byłaby kompletna. Pierwszy do dobrego żartu i ostatni, który odmówi degustacji!",
-      cardTeaser: "Wesołych Świąt! W weekend 2–4 kwietnia czeka na Was atrakcja. Zeskanuj kod i wystrzel kapsel!"
     }
   }
 };
