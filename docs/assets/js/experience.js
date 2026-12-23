@@ -407,6 +407,11 @@
 
       <p class="footer-sign">${eventData.ticketFooter}</p>
     </section>
+
+    <button class="scroll-cue" id="scroll-cue" type="button" aria-label="Przesuń niżej">
+      <span>Przesuń niżej</span>
+      <span class="scroll-cue-arrow">↓</span>
+    </button>
   `;
 
   /* ========================================================================
@@ -421,6 +426,20 @@
 
   const unlockedScenes = new Set(["scene-1"]);
   const chapterNav = document.getElementById("chapter-nav");
+  const scrollCue = document.getElementById("scroll-cue");
+
+  function updateScrollCue() {
+    const remaining = document.documentElement.scrollHeight - (window.scrollY + window.innerHeight);
+    scrollCue.classList.toggle("visible", remaining > 65);
+  }
+
+  scrollCue.addEventListener("click", () => {
+    window.scrollBy({ top: Math.round(window.innerHeight * 0.72), behavior: "smooth" });
+  });
+
+  window.addEventListener("scroll", updateScrollCue, { passive: true });
+  window.addEventListener("resize", updateScrollCue, { passive: true });
+  setTimeout(updateScrollCue, 250);
 
   function unlockScene(sceneId) {
     const el = document.getElementById(sceneId);
@@ -433,6 +452,7 @@
     chapterNav.classList.add("visible");
     setTimeout(() => {
       el.scrollIntoView({ behavior: "smooth", block: "start" });
+      setTimeout(updateScrollCue, 450);
     }, 60);
   }
 
@@ -589,6 +609,7 @@
       vibrate([30, 40, 60]);
       playFanfare();
       launchConfetti(80);
+      setTimeout(updateScrollCue, 120);
     }
 
     function scratchAt(clientX, clientY) {
@@ -717,6 +738,7 @@
     playFanfare();
     launchConfetti(70);
     vibrate([25, 30, 50]);
+    setTimeout(updateScrollCue, 120);
   }
 
   if (eventData.theme === "rusalka") {
